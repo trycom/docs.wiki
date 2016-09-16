@@ -85,6 +85,6 @@ These events can be consumed by merchants via webhook. You are able to register 
 If there is an event you would like us to expose, let us know at <engineering@try.com> and we can probably enable it pretty quickly.
 
 ### Frontend Analytics Events
-These events can be consumed by merchants via our Javascript SDK. 
+These events can be consumed by merchants via our frontend SDKs (Javascript, iOS, Android). 
 
 * [[Frontend Analytics Docs|frontend-analytics-docs]]
