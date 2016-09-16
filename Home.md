@@ -1,9 +1,26 @@
 # Table of Contents
+The Try.com Integration consists of a Drop-In UI and an optional server-side integration. This is how can support super quick (2 lines of code) integrations all the way up to full sophisticated integrations. If we have a plugin for your platform, you get a sophisticated integration for free!
 
 * [[Integration Guide|home#integration-guide]]
-
+* Drop-In UI
+ * Javascript SDK
+  * Initialize SDK
+  * (Optional) Checkout with Try.com (Express Checkout button)
+  * (Optional) Try Button
+ * iOS (Coming Soon)
+* Server-side Integration
  * [[Shopify|shopify-docs]]
  * [Custom Installation (any platform)](https://paper.dropbox.com/doc/Try.com-Integration-Guide-jV2XOoSywXVfiEllNwDbB)
+  * Create Order
+   * Create Order Using Try.com Checkout Data
+   * Receive Risk Decision
+   * Order Fulfillment
+   * (Optional) Cancel Order
+  * (Optional) Incoming Return Parcel
+   * Return Label in box
+   * Return Label not in box
+   * Sync Returns to Your RMA
+  * (Optional) Reconcile Returns
 
 * [[Analytics Guide|home#analytics-guide]]
   * [[Frontend Analytics Docs|frontend-analytics-docs]]
