@@ -26,6 +26,37 @@ or if you have a custom ecommerce system, you can use our SDKs for any language 
 
 ## Step 3. Configure Emails
 
-***
+There are 5 types of emails you can enable and configure. You also need to configure Global Email settings which apply to all emails, for things like your logo etc...
+
+* Global Email Settings
+* Order Success
+* Parcel Shipped
+* Parcel Delivered
+* Return Reminder
+* Return Label Created
+
+#### Configure via Merchant Portal
+You have the option of turning any one of these emails on or off, as well as the ability to customize the content, and to: from: reply-to: subject: fields directly from the Merchant Portal. Be sure to test each of these before you go-live.
+
+#### Completely Custom Emails (advanced)
+We already provide a significant amount of customization, but if you prefer to power your own emails, we are able to support that by exposing webhooks to you for each transactional event.
+
 
 # Analytics
+
+All aspects of the Try.com experience are exposed, so you can feed them to whichever BI/analytics tools you already use. This allows you the deepest level of integration, providing you ultimate flexibility as if you owned the Try.com codebase in house.
+
+## Frontend vs Server-side Event Strategy
+
+It is important to understand that some events are triggered on the customer's browser/app (frontend), and some are triggered on the server-side. These events are always mutually exclusive, we never send the same event from both the frontend and server-side. 
+
+##### Strategy Example
+For example, the frontend is responsible for capturing events like `register.via_email.viewed` to signify that the email registration page was presented to the user. However, `user.registered` is a server-side concept, so that is a server-side event.
+
+### Server-side Analytics Events
+These events can be consumed by merchants via webhook. You are able to register your server-side analytics callback endpoint via the Merchant Portal.
+
+### Frontend Analytics Events
+These events can be consumed by merchants via our Javascript SDK. 
+
+* [[Javascript SDK Analytics|js-sdk-analytics-docs]]
