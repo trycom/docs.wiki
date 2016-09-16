@@ -46,15 +46,39 @@ We already provide a significant amount of customization, but if you prefer to p
 
 All aspects of the Try.com experience are exposed, so you can feed them to whichever BI/analytics tools you already use. This allows you the deepest level of integration, providing you ultimate flexibility as if you owned the Try.com codebase in house.
 
-## Frontend vs Server-side Event Strategy
+## Frontend vs Server-side Strategy
 
 It is important to understand that some events are triggered on the customer's browser/app (frontend), and some are triggered on the server-side. These events are always mutually exclusive, we never send the same event from both the frontend and server-side. 
 
-##### Strategy Example
+##### Frontend vs Server-side Source Example
 For example, the frontend is responsible for capturing events like `register.via_email.viewed` to signify that the email registration page was presented to the user. However, `user.registered` is a server-side concept, so that is a server-side event.
+
+## Naming Strategy
+
+We use dot notation to help analysts make sense of the huge amount of events we expose across all our apps, products and platforms. 
+
+There may be some exceptions, but normally, we aim to use the following naming strategy:
+
+`[frontend_product].[entity].[optional_modifier].[action]`
+
+In terms of English grammar, this usually means:
+
+`[noun].[noun].[optional adjective].[verb]`
+
+##### Naming Example
+
+```
+// If you are using the Express Checkout product, when the user is presented with the Facebook Connect registration page, the following event gets fired from our Javascript SDK.
+
+express_checkout.user.register.via_facebook.viewed
+```
 
 ### Server-side Analytics Events
 These events can be consumed by merchants via webhook. You are able to register your server-side analytics callback endpoint via the Merchant Portal.
+
+* Full list of server-side events (coming soon)
+
+If there is an event you would like us to expose, let us know at <engineering@try.com> and we can probably enable it pretty quickly.
 
 ### Frontend Analytics Events
 These events can be consumed by merchants via our Javascript SDK. 
