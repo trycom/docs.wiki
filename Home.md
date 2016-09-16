@@ -2,11 +2,11 @@
 
 * [[Integration Guide|home#integration-guide]]
 
-> [[Shopify|shopify-docs]]
-> [Custom Installation (any platform)](https://paper.dropbox.com/doc/Try.com-Integration-Guide-jV2XOoSywXVfiEllNwDbB)
+ * [[Shopify|shopify-docs]]
+ * [Custom Installation (any platform)](https://paper.dropbox.com/doc/Try.com-Integration-Guide-jV2XOoSywXVfiEllNwDbB)
 
 * [[Analytics Guide|home#analytics-guide]]
-> [[Frontend Analytics Docs|frontend-analytics-docs]]
+  * [[Frontend Analytics Docs|frontend-analytics-docs]]
 
 # Integration Guide
 Integration with Try.com is as simple as dropping in a link, or as sophisticated as you want it to be, we support the full gamut of integration options.
