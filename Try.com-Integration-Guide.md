@@ -50,7 +50,7 @@ All aspects of the Try.com experience are exposed, so you can feed them to which
 
 It is important to understand that some events are triggered on the customer's browser/app (frontend), and some are triggered on the server-side. These events are always mutually exclusive, we never send the same event from both the frontend and server-side. 
 
-##### Frontend vs Server-side Source Example
+#### Frontend vs Server-side Source Example
 For example, the frontend is responsible for capturing events like `register.via_email.viewed` to signify that the email registration page was presented to the user. However, `user.registered` is a server-side concept, so that is a server-side event.
 
 ## Naming Strategy
@@ -59,13 +59,15 @@ We use dot notation to help analysts make sense of the huge amount of events we 
 
 There may be some exceptions, but normally, we aim to use the following naming strategy:
 
-`[frontend_product].[entity].[optional_modifier].[action]`
+`[feature].[entity.heirarchy].[optional_modifier].[action]`
+
+The important thing is that events always end in a verb in past tense. A feature is a major subcomponent of the Try.com ecosystem, for example, `try_button`, `express_checkout`, `risk`, `merchant_portal`, `consumer_portal`, `
 
 In terms of English grammar, this usually means:
 
-`[noun].[noun].[optional adjective].[verb]`
+`[noun].[noun].[optional adjective].[verb (past tense)]`
 
-##### Naming Example
+#### Naming Example
 
 ```
 // If you are using the Express Checkout product, when the user is presented with the Facebook Connect registration page, the following event gets fired from our Javascript SDK.
