@@ -1,6 +1,11 @@
-Integration with Try.com is as simple as dropping in a link, or as sophisticated as you want it to be, we support the full gamut of integration options.
+# Table of Contents
+
+* [[Integration Guide|integration-guide]]
+* [[Analytics Guide|analytics-guide]]
+
 
 # Integration Guide
+Integration with Try.com is as simple as dropping in a link, or as sophisticated as you want it to be, we support the full gamut of integration options.
 
 ## Step 1. Create a Merchant Account
 
@@ -44,7 +49,7 @@ You have the option of turning any one of these emails on or off, as well as the
 We already provide a significant amount of customization, but if you prefer to power your own emails, we are able to support that by exposing webhooks to you for each transactional event.
 
 
-# Analytics
+# Analytics Guide
 
 All aspects of the Try.com experience are exposed, so you can feed them to whichever BI/analytics tools you already use. This allows you the deepest level of integration, providing you ultimate flexibility as if you owned the Try.com codebase in house.
 
