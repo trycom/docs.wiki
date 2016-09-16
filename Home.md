@@ -87,4 +87,4 @@ If there is an event you would like us to expose, let us know at <engineering@tr
 ### Frontend Analytics Events
 These events can be consumed by merchants via our Javascript SDK. 
 
-* [[Javascript SDK Analytics|js-sdk-analytics-docs]]
+* [[Frontend Analytics Docs|frontend-analytics-docs]]
