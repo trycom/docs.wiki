@@ -24,7 +24,7 @@ To make installation easy, we've built plugins for popular ecommerce platforms w
 
 or if you have a custom ecommerce system, you can use our SDKs for any language and use our custom guide:
 
-* [[Custom Installation (any platform)|custom-docs]]
+* [Custom Installation (any platform)](https://paper.dropbox.com/doc/Try.com-Integration-Guide-jV2XOoSywXVfiEllNwDbB)
 
 ## Step 3. Configure Emails
 
