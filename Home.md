@@ -1,8 +1,8 @@
 # Table of Contents
 The Try.com Integration consists of a Drop-In UI and an optional server-side integration. This is how can support super quick (2 lines of code) integrations all the way up to full sophisticated integrations. If we have a plugin for your platform, you get a sophisticated integration for free!
 
-
-1. [[Integration Guide|integration-guide]]
+1. Create Merchant Account
+1. Install
  1. Drop-In UI
     1. Javascript SDK
         1. Initialize SDK
@@ -24,7 +24,7 @@ The Try.com Integration consists of a Drop-In UI and an optional server-side int
          1. Return Label not in box
      1. Return Parcel Created
  1. (Optional) Reconcile Returns
-
+1. Configure Emails
 1. [[Analytics Guide|analytics-guide]]
      1. [[Frontend Analytics Docs|frontend-analytics-docs]]
      1. _Server-side Analytics (Coming Soon)_
