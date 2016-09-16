@@ -1,5 +1,7 @@
 Integration with Try.com is as simple as dropping in a link, or as sophisticated as you want it to be, we support the full gamut of integration options.
 
+# Setup
+
 ## Step 1. Create a Merchant Account
 
 * Go to <https://try.com/merchants/new> to create your Merchant Account
