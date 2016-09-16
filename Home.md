@@ -11,7 +11,7 @@ The Try.com Integration consists of a Drop-In UI and an optional server-side int
      1. _iOS (Coming Soon)_
  1. Create Order
      1. Manual (no integration required, but not recommended)
-     1. Shopify Installation
+     1. [[Shopify|https://paper.dropbox.com/doc/Try.com-Shopify-Integration-jx5rH6vD58Cq0ZYYF4TsL]]
      1. Other Popular Platforms
      1. [Custom Installation (any platform)](https://paper.dropbox.com/doc/Try.com-Integration-Guide-jV2XOoSywXVfiEllNwDbB)
          1. Create Order Using Try.com Checkout Data
@@ -42,7 +42,7 @@ Integration with Try.com is as simple as dropping in a link, or as sophisticated
 To make installation easy, we've built plugins for popular ecommerce platforms which gives you an advanced integration quickly and easily.
 
 ### Installation Instructions by Platform:
-* [[Shopify|shopify-docs]]
+* [[Shopify|https://paper.dropbox.com/doc/Try.com-Shopify-Integration-jx5rH6vD58Cq0ZYYF4TsL]]
 * Magento (coming soon)
 * Hybris (coming soon)
 * Demandware (coming soon)
