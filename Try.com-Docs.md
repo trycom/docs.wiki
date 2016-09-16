@@ -1,6 +1,6 @@
 Integration with Try.com is as simple as dropping in a link, or as sophisticated as you want it to be, we support the full gamut of integration options.
 
-# Setup
+# Installation Guide
 
 ## Step 1. Create a Merchant Account
 
