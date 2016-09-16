@@ -1,29 +1,32 @@
 # Table of Contents
 The Try.com Integration consists of a Drop-In UI and an optional server-side integration. This is how can support super quick (2 lines of code) integrations all the way up to full sophisticated integrations. If we have a plugin for your platform, you get a sophisticated integration for free!
 
-* [[Integration Guide|home#integration-guide]]
-* Drop-In UI
- * Javascript SDK
-  * Initialize SDK
-  * (Optional) Checkout with Try.com (Express Checkout button)
-  * (Optional) Try Button
- * iOS (Coming Soon)
-* Server-side Integration
- * [[Shopify|shopify-docs]]
- * [Custom Installation (any platform)](https://paper.dropbox.com/doc/Try.com-Integration-Guide-jV2XOoSywXVfiEllNwDbB)
-  * Create Order
-   * Create Order Using Try.com Checkout Data
-   * Receive Risk Decision
-   * Order Fulfillment
-   * (Optional) Cancel Order
-  * (Optional) Incoming Return Parcel
-   * Return Label in box
-   * Return Label not in box
-   * Sync Returns to Your RMA
-  * (Optional) Reconcile Returns
 
-* [[Analytics Guide|home#analytics-guide]]
-  * [[Frontend Analytics Docs|frontend-analytics-docs]]
+1. [[Integration Guide|home#integration-guide]]
+ 1. Drop-In UI
+    1. Javascript SDK
+        1. Initialize SDK
+        1. (Optional) Checkout with Try.com (Express Checkout button)
+        1. (Optional) Try Button
+     1. _iOS (Coming Soon)_
+ 1. Server-side Integration (Optional but highly recommended)
+     1. [[Shopify|shopify-docs]]
+     1. [Custom Installation (any platform)](https://paper.dropbox.com/doc/Try.com-Integration-Guide-jV2XOoSywXVfiEllNwDbB)
+         1. Create Order
+         1. Create Order Using Try.com Checkout Data
+         1. Receive Risk Decision
+         1. Order Fulfillment
+         1. (Optional) Cancel Order
+ 1. (Optional) Returns RMA Integration
+     1. Obtain Return Tracking Number
+         1. Return Label in box
+         1. Return Label not in box
+     1. Return Parcel Created
+ 1. (Optional) Reconcile Returns
+
+1. [[Analytics Guide|home#analytics-guide]]
+     1. [[Frontend Analytics Docs|frontend-analytics-docs]]
+     1. _Server-side Analytics (Coming Soon)_
 
 # Integration Guide
 Integration with Try.com is as simple as dropping in a link, or as sophisticated as you want it to be, we support the full gamut of integration options.
