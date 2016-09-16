@@ -9,10 +9,11 @@ The Try.com Integration consists of a Drop-In UI and an optional server-side int
         1. (Optional) Checkout with Try.com (Express Checkout button)
         1. (Optional) Try Button
      1. _iOS (Coming Soon)_
- 1. Server-side Integration (Optional but highly recommended)
-     1. [[Shopify|shopify-docs]]
-     1. [Custom Installation (any platform)](https://paper.dropbox.com/doc/Try.com-Integration-Guide-jV2XOoSywXVfiEllNwDbB)
-         1. Create Order
+ 1. Create Order
+     1. Manual (no integration required, but not recommended)
+     1. Shopify Installation
+     1. Other Popular Platforms
+     1. Custom Installation (any platform)
          1. Create Order Using Try.com Checkout Data
          1. Receive Risk Decision
          1. Order Fulfillment
