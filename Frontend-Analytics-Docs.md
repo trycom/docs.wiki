@@ -1,3 +1,4 @@
+### Javascript SDK
 We have exposed `TrySDK.analytics.onTrack`, make sure you call it after the TrySDK has been initialized (for that you need to define a `window.tryAsyncInit` function)
 
 Concrete example
