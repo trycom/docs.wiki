@@ -61,7 +61,7 @@ There may be some exceptions, but normally, we aim to use the following naming s
 
 `[feature].[entity.heirarchy].[optional_modifier].[action]`
 
-The important thing is that events always end in a verb in past tense. A feature is a major subcomponent of the Try.com ecosystem, for example, `try_button`, `express_checkout`, `risk`, `merchant_portal`, `consumer_portal`, `
+The important thing is that events always end in a verb in past tense. A feature is a major subcomponent of the Try.com ecosystem, for example, `try_button`, `express_checkout`, `risk`, `merchant_portal`, `consumer_portal`. Sometimes it doesn't make sense to include a feature, especially for server-side events.
 
 In terms of English grammar, this usually means:
 
