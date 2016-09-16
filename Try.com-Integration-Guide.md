@@ -9,6 +9,8 @@ Integration with Try.com is as simple as dropping in a link, or as sophisticated
 
 To make installation easy, we've built plugins for popular ecommerce platforms which gives you an advanced integration quickly and easily.
 
+## Step 3. Configure Emails
+
 ### Installation Instructions by Platform:
 * [[Shopify|shopify-docs]]
 * Magento (coming soon)
