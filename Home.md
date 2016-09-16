@@ -1,7 +1,7 @@
 # Table of Contents
 
-* [[Integration Guide|#integration-guide]]
-* [[Analytics Guide|#analytics-guide]]
+* [[Integration Guide|wiki#integration-guide]]
+* [[Analytics Guide|wiki#analytics-guide]]
 
 # Integration Guide
 Integration with Try.com is as simple as dropping in a link, or as sophisticated as you want it to be, we support the full gamut of integration options.
