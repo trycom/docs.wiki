@@ -2,7 +2,7 @@
 The Try.com Integration consists of a Drop-In UI and an optional server-side integration. This is how can support super quick (2 lines of code) integrations all the way up to full sophisticated integrations. If we have a plugin for your platform, you get a sophisticated integration for free!
 
 
-1. [[Integration Guide|home#integration-guide]]
+1. Integration Guide
  1. Drop-In UI
     1. Javascript SDK
         1. Initialize SDK
