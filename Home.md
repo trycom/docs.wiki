@@ -1,8 +1,10 @@
 # Table of Contents
 
 * [[Integration Guide|home#integration-guide]]
+
 > [[Shopify|shopify-docs]]
 > [Custom Installation (any platform)](https://paper.dropbox.com/doc/Try.com-Integration-Guide-jV2XOoSywXVfiEllNwDbB)
+
 * [[Analytics Guide|home#analytics-guide]]
 > [[Frontend Analytics Docs|frontend-analytics-docs]]
 
