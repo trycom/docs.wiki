@@ -13,7 +13,7 @@ The Try.com Integration consists of a Drop-In UI and an optional server-side int
      1. Manual (no integration required, but not recommended)
      1. Shopify Installation
      1. Other Popular Platforms
-     1. Custom Installation (any platform)
+     1. [Custom Installation (any platform)](https://paper.dropbox.com/doc/Try.com-Integration-Guide-jV2XOoSywXVfiEllNwDbB)
          1. Create Order Using Try.com Checkout Data
          1. Receive Risk Decision
          1. Order Fulfillment
