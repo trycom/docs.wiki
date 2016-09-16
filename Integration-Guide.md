@@ -13,3 +13,7 @@ To make it even easier, we've built plugins for the most popular ecommerce platf
 * IBM Websphere (coming soon)
 * ATG (coming soon)
 * GSI Commerce (coming soon)
+
+or if you have a custom ecommerce system, you can use our SDKs for any language and use our custom guide:
+
+* [[Custom Integration Guide (any platform)|custom-docs]]
