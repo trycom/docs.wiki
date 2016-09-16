@@ -29,8 +29,7 @@ The Try.com Integration consists of a Drop-In UI and an optional server-side int
      1. [[Frontend Analytics Docs|frontend-analytics-docs]]
      1. _Server-side Analytics (Coming Soon)_
 
-# Integration Guide
-Integration with Try.com is as simple as dropping in a link, or as sophisticated as you want it to be, we support the full gamut of integration options.
+***
 
 ## Step 1. Create a Merchant Account
 
