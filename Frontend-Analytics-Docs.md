@@ -33,10 +33,9 @@ All events come with a minimum payload of:
 ```javascript
 {
   url: String,
-  anonymousId: String, // A volatile (not persisted in our DB) way of identifying a unique visitor, to track him post-registration
   userId: Option[String], // Only defined if the user is logged in
   context: {
-    library: 'Try.com SDK',
+    platform: 'js-sdk',
     version: String
   }
 }
