@@ -1,11 +1,13 @@
 ### Javascript SDK
 We have exposed `TrySDK.analytics.onTrack` for piping analytics events to you. Make sure you call it after the TrySDK has been initialized (for initializing the Javascript SDK you will already have defined a `window.tryAsyncInit` function)
 
-##### Register Callback
+##### Register and Optionally Remove Callbacks
 
 ```html
 <script>
 window.tryAsyncInit = function() {
+
+  // register a callback
   var myCustomCallback = TrySDK.analytics.onTrack(eventName, payload){
     // this callback is triggered every time an analytics event is fired
 
@@ -18,16 +20,17 @@ window.tryAsyncInit = function() {
     });
   });
 
+  // You can register as many callbacks as you like
+  
+  // Since `onTrack()` returns the reference to your callback
+  // You can also remove callbacks by passing in that reference to `offTrack`
+  if(someReasonToStopPiping === true) {
+    `TrySDK.analytics.offTrack(myCustomCallback)`;
+  }
 
 }
 </script>
 ```
-
-##### Remove Callback
-
-`onTrack()` returns the callback you passed for convenience
-`TrySDK.analytics.offTrack(myCustomCallback)` is also exposed to remove the callback.
-
 
 
 All events come with a minimum payload of:
