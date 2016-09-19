@@ -1,33 +1,34 @@
 ### Javascript SDK
-We have exposed `TrySDK.analytics.onTrack`, make sure you call it after the TrySDK has been initialized (for that you need to define a `window.tryAsyncInit` function)
+We have exposed `TrySDK.analytics.onTrack` for piping analytics events to you. Make sure you call it after the TrySDK has been initialized (for initializing the Javascript SDK you will already have defined a `window.tryAsyncInit` function)
 
-Concrete example
+##### Register Callback
 
 ```html
 <script>
 window.tryAsyncInit = function() {
-  TrySDK.analytics.onTrack(function(eventName, payload){
-    //_ga.push(...)
-  })
+  var myCustomCallback = TrySDK.analytics.onTrack(eventName, payload){
+    // this callback is triggered every time an analytics event is fired
+
+    // so for example you can pipe all events to Google Analytics
+    ga('send', {
+      hitType: 'event',
+      eventCategory: 'Try.com',
+      eventLabel: 'Home-Try-On-Campaign-5451',
+      eventAction: eventName,
+    });
+  });
+
+
 }
 </script>
 ```
 
-`TrySDK.analytics.offTrack(cb)` is also exposed to remove the callback.  
-`onTrack` returns the callback you passed for convenience
+##### Remove Callback
 
-```javascript
-var analyticsCb = function(eventName) {
-  _ga.push(...)
-}
-TrySDK.analytics.onTrack(analyticsCb)
-TrySDK.analytics.offTrack(analyticsCb)
+`onTrack()` returns the callback you passed for convenience
+`TrySDK.analytics.offTrack(myCustomCallback)` is also exposed to remove the callback.
 
-// The following is the same, 
-// but using the convenience of an anonymous function
-var cb = TrySDK.analytics.onTrack(function(...))
-TrySDK.analytics.offTrack(cb);
-```
+
 
 All events come with a minimum payload of:
 ```javascript
