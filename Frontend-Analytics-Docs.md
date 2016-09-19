@@ -45,6 +45,13 @@ All events come with a minimum payload of:
 }
 ```
 
+
+### Express Checkout Analytics Events
+TBD
+
+
+### Try Button Analytics Events
+
 The payload might be extended with additional data depending on the event (see the table below).
 
 
