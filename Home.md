@@ -27,7 +27,7 @@ To make installation easy, we've built plugins for popular ecommerce platforms w
 
 
 or if you have a custom ecommerce system, you can use our server-side SDKs which makes it easy to work with our REST API
-* Server-side SDK Integration Guide|Server-side-SDK-Integration Guide (coming soon)
+* Server-side SDK Integration Guide (coming soon)
 
 or you can use our REST API directly
 * [[REST API Integration Guide|REST-API-Integration Guide]]
