@@ -1,9 +1,10 @@
 1. **Drop-In UI**
-    1. Javascript SDK
-        1. Initialize SDK
-        1. (Optional) Checkout with Try.com (Express Checkout button)
-        1. (Optional) Try Button
-     1. _iOS (Coming Soon)_
+  1. Web (Javascript SDK)
+    1. Initialize SDK
+    1. (Optional) Try Button
+    1. (Optional) Checkout with Try.com (Express Checkout button)
+    1. (Optional) Hosted Cart (coming soon)
+  1. _iOS (Coming Soon)_
 1. **Create Order**
      1. Create Order Using Try.com Checkout Data
      1. Receive Risk Decision
