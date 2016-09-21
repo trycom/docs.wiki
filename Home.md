@@ -1,18 +1,6 @@
 # Table of Contents
 The Try.com Integration consists of a Drop-In UI and an optional server-side integration. This is how can support super quick (2 lines of code) integrations all the way up to full sophisticated integrations. If we have a plugin for your platform, you get a sophisticated integration for free!
 
-1. Create Merchant Account
-1. Install
-  1. [[No-Engineering Integration Guide|No-Engineering-Integration-Guide]] (no engineering required)
-  1. [[Shopify Integration Guide|Shopify-Integration-Guide]]
-  1. Other Popular Platforms (coming soon)
-  1. Server-side SDK Integration Guide|Server-side-SDK-Integration Guide (coming soon)
-  1. [[REST API Integration Guide|REST-API-Integration Guide]]
-1. Configure Emails
-1. [[Analytics Guide|analytics-guide]]
-     1. [[Frontend Analytics Docs|frontend-analytics-docs]]
-     1. _Server-side Analytics (Coming Soon)_
-
 ***
 
 ## Step 1. Create a Merchant Account
@@ -25,7 +13,9 @@ The Try.com Integration consists of a Drop-In UI and an optional server-side int
 To make installation easy, we've built plugins for popular ecommerce platforms which gives you an advanced integration quickly and easily.
 
 ### Installation Instructions by Platform:
-* [[Shopify|https://paper.dropbox.com/doc/Try.com-Shopify-Integration-jx5rH6vD58Cq0ZYYF4TsL]]
+
+* [[No-Engineering Integration Guide|No-Engineering-Integration-Guide]] (no engineering required)
+* [[Shopify Integration Guide|Shopify-Integration-Guide]]
 * Magento (coming soon)
 * Hybris (coming soon)
 * Demandware (coming soon)
@@ -35,9 +25,12 @@ To make installation easy, we've built plugins for popular ecommerce platforms w
 * ATG (coming soon)
 * GSI Commerce (coming soon)
 
-or if you have a custom ecommerce system, you can use our SDKs for any language and use our custom guide:
 
-* [Custom Installation (any platform)](https://paper.dropbox.com/doc/Try.com-Integration-Guide-jV2XOoSywXVfiEllNwDbB)
+or if you have a custom ecommerce system, you can use our server-side SDKs which makes it easy to work with our REST API
+* Server-side SDK Integration Guide|Server-side-SDK-Integration Guide (coming soon)
+
+or you can use our REST API directly
+* [[REST API Integration Guide|REST-API-Integration Guide]]
 
 ## Step 3. Configure Emails
 
@@ -56,4 +49,6 @@ You have the option of turning any one of these emails on or off, as well as the
 #### Completely Custom Emails (advanced)
 We already provide a significant amount of customization, but if you prefer to power your own emails, we are able to support that by exposing webhooks to you for each transactional event.
 
+## Step 4. Set up Analytics
 
+[[Analytics Guide]]
