@@ -1,3 +1,4 @@
+### Summary
 1. **Drop-In UI**
   1. Web (Javascript SDK)
     1. Initialize SDK
@@ -16,3 +17,6 @@
          1. Return Label not in box
      1. Return Parcel Created
 1. **(Optional) Reconcile Returns**
+
+### Detail
+https://paper.dropbox.com/doc/Try.com-Integration-Guide-jV2XOoSywXVfiEllNwDbB
