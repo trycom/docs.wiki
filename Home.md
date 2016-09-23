@@ -43,6 +43,12 @@ There are 5 types of emails you can enable and configure. You also need to confi
 * Return Reminder
 * Return Label Created
 
+###### Email Configuration Guide
+Here is an image showing examples of the transactional emails and the corresponding variables you can configure in the Merchant Portal.
+![](https://s3-us-west-1.amazonaws.com/trycom/docs/01-transactional-emails/email-examples.png)
+
+All emails are designed to work responsively across all devices.
+
 #### Configure via Merchant Portal
 You have the option of turning any one of these emails on or off, as well as the ability to customize the content, and to: from: reply-to: subject: fields directly from the Merchant Portal. Be sure to test each of these before you go-live.
 
