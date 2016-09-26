@@ -14,7 +14,6 @@ This is all configured in the Merchant Portal in the "Drop-in UI" section.
 
 ### Express Checkout
 We have a separate Javascript SDK if you wish to use the Express Checkout instead of the Try Button.
-https://paper.dropbox.com/doc/Try.com-Shopify-Integration-jx5rH6vD58Cq0ZYYF4TsL
 
 [[Install Express Checkout Javascript|Express-Checkout-Javascript-SDK]]
 
