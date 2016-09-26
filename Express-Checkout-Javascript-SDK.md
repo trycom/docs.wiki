@@ -32,6 +32,24 @@ window.tryAsyncInit = function() {
 
 ```
 
+And your button listener is now as simple as this
+
+```
+myButton.onClick = function() {
+
+  var checkoutConfig = {
+    redirectUrl: 'https://YOURDOMAIN.com/checkout-success.html',
+    currency: 'USD',
+    shopifyCustomerId: 'abc',
+    colorIsVariantOptionIndex: 0,
+    sizeIsVariantOptionIndex: 1,
+  };
+
+  TrySDK.shopifyHelpers.checkout(checkoutConfig);
+
+}
+```
+
 #### Custom Platform
 ```
 myButton.onclick = function() {
