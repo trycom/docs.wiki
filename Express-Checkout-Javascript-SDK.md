@@ -15,9 +15,11 @@ window.tryAsyncInit = function() {
 ```
 
 ### Add a listener for your Checkout with Try.com Button
+You are responsible for replacing your Checkout button with the “Checkout with Try.com” when your shopping cart contains tryable products.
+
 
 #### Shopify
-If you are on Shopify, we've made it easy for you to build the correct payload.
+If you are on Shopify, we've made it easy for you to build the correct payload. The order will automatically sync to your Shopify customer because we link the order to the current cart session.
 
 ###### Include the Shopify Helpers
 Your init script now looks like this
@@ -49,6 +51,7 @@ myButton.onClick = function() {
 
 }
 ```
+This will open the Try.com Checkout UI that will guide the customer through the checkout process.
 
 #### Custom Platform
 ```
