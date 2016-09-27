@@ -12,10 +12,10 @@ The Try.com Integration consists of a Drop-In UI and an optional server-side int
 
 To make installation easy, we've built plugins for popular ecommerce platforms which gives you an advanced integration quickly and easily.
 
-#### Zero Integration Option
+### Zero Integration Option
 * [[Zero Integration Guide|Zero-Integration-Guide]] (no engineering required)
 
-#### Plugin Integration Option (One-click Install)
+### Plugin Integration Option (One-click Install)
 
 * [[Shopify Integration Guide|Shopify-Integration-Guide]]
 * Magento (coming soon)
@@ -27,11 +27,8 @@ To make installation easy, we've built plugins for popular ecommerce platforms w
 * ATG (coming soon)
 * GSI Commerce (coming soon)
 
-
-or if you have a custom ecommerce system, you can use our server-side SDKs which makes it easy to work with our REST API
+### Custom Integration Option
 * Server-side SDK Integration Guide (coming soon)
-
-or you can use our REST API directly
 * [[REST API Integration Guide|REST-API-Integration Guide]]
 
 ## Step 3. Configure Emails
