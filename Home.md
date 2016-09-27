@@ -15,7 +15,7 @@ To make installation easy, we've built plugins for popular ecommerce platforms w
 #### Zero Integration Option
 * [[Zero Integration Guide|Zero-Integration-Guide]] (no engineering required)
 
-#### Plugin Option (One-click Install)
+#### Plugin Integration Option (One-click Install)
 
 * [[Shopify Integration Guide|Shopify-Integration-Guide]]
 * Magento (coming soon)
