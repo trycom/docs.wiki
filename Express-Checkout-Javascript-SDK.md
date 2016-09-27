@@ -2,7 +2,7 @@ There is a separate Javascript SDK for the Express Checkout, so be sure not to u
 
 ## Step 1. Include the Express Checkout Javascript SDK
 
-#### Shopify
+### Shopify
 If you are on Shopify, we've made it easy for you to build the correct payload. The order will automatically sync to your Shopify customer because we link the order to the current cart session.
 
 Your init script should look like this
@@ -19,7 +19,7 @@ window.tryAsyncInit = function() {
 
 ```
 
-#### Custom Platform
+### Custom Platform
 Copy and paste this HTML in the `<head>` of every page on your site.
 Don't worry, it doesn't affect your page load speed since it loads the scripts asynchronously.
 This code only loads and initializes the SDK. It does not inject the Checkout Button or make any changes to your customers' user experience.
@@ -37,7 +37,7 @@ window.tryAsyncInit = function() {
 You are responsible for replacing your Checkout button with the “Checkout with Try.com” when your shopping cart contains tryable products.
 
 
-#### Shopify
+### Shopify
 
 ```
 myButton.onClick = function() {
@@ -56,7 +56,7 @@ myButton.onClick = function() {
 ```
 This will open the Try.com Checkout UI that will guide the customer through the checkout process.
 
-#### Custom Platform
+### Custom Platform
 ```
 myButton.onclick = function() {
   TrySDK.checkout.open({
