@@ -13,7 +13,7 @@ The Try.com Integration consists of a Drop-In UI and an optional server-side int
 To make installation easy, we've built plugins for popular ecommerce platforms which gives you an advanced integration quickly and easily.
 
 #### Zero Integration Option
-* [[Zero Integration|Zero-Integration]] (no engineering required)
+* [[Zero Integration Guide|Zero-Integration-Guide]] (no engineering required)
 
 #### Installation Instructions by Platform:
 
