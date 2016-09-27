@@ -5,12 +5,11 @@
 
 ## Step 2. Integration
 
-To make installation easy, we've built plugins for popular ecommerce platforms which gives you an advanced integration quickly and easily.
-
 ### Zero Integration Option
 * [[Zero Integration Guide|Zero-Integration-Guide]] (no engineering required)
 
 ### Plugin Integration Option (One-click Install)
+To make installation easy, we've built plugins for popular ecommerce platforms which gives you an advanced integration quickly and easily.
 
 * [[Shopify Integration Guide|Shopify-Integration-Guide]]
 * Magento (coming soon)
