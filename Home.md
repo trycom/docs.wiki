@@ -12,9 +12,11 @@ The Try.com Integration consists of a Drop-In UI and an optional server-side int
 
 To make installation easy, we've built plugins for popular ecommerce platforms which gives you an advanced integration quickly and easily.
 
-### Installation Instructions by Platform:
-
+#### Zero Integration Option
 * [[Zero Integration|Zero-Integration]] (no engineering required)
+
+#### Installation Instructions by Platform:
+
 * [[Shopify Integration Guide|Shopify-Integration-Guide]]
 * Magento (coming soon)
 * Hybris (coming soon)
