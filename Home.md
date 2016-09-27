@@ -1,5 +1,4 @@
 # Table of Contents
-***
 
 ## Step 1. Create a Merchant Account
 
