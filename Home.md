@@ -14,7 +14,7 @@ To make installation easy, we've built plugins for popular ecommerce platforms w
 
 ### Installation Instructions by Platform:
 
-* [[Drop-In Link Integration Guide|No-Engineering-Integration-Guide]] (no engineering required)
+* [[Zero Integration|Zero-Integration]] (no engineering required)
 * [[Shopify Integration Guide|Shopify-Integration-Guide]]
 * Magento (coming soon)
 * Hybris (coming soon)
