@@ -8,7 +8,7 @@ The Try.com Integration consists of a Drop-In UI and an optional server-side int
 * Go to <https://try.com/merchants/new> to create your Merchant Account
 * Contact <engineering@try.com> to gain access to the Merchant Portal
 
-## Step 2. Install
+## Step 2. Integration
 
 To make installation easy, we've built plugins for popular ecommerce platforms which gives you an advanced integration quickly and easily.
 
