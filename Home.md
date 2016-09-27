@@ -1,5 +1,3 @@
-# Table of Contents
-
 ## Step 1. Create a Merchant Account
 
 * Go to <https://try.com/merchants/new> to create your Merchant Account
