@@ -1,6 +1,6 @@
 There is a separate Javascript SDK for the Express Checkout, so be sure not to use the Try Button SDK.
 
-### Include the Express Checkout Javascript SDK
+## Step 1. Include the Express Checkout Javascript SDK
 
 #### Shopify
 If you are on Shopify, we've made it easy for you to build the correct payload. The order will automatically sync to your Shopify customer because we link the order to the current cart session.
@@ -33,7 +33,7 @@ window.tryAsyncInit = function() {
 </script>
 ```
 
-### Add a listener for your Checkout with Try.com Button
+## Step 2. Add a listener for your Checkout with Try.com Button
 You are responsible for replacing your Checkout button with the “Checkout with Try.com” when your shopping cart contains tryable products.
 
 
