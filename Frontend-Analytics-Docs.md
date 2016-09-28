@@ -18,6 +18,12 @@ window.tryAsyncInit = function() {
       eventLabel: 'Home-Try-On-Campaign-5451',
       eventAction: eventName,
     });
+
+    // if you also want to single out the conversion events and fire a specific snippet only on conversion
+    if(eventName === 'try_button.try_successful.viewed' || eventName === 'try_button.try_over_limit.viewed') {
+      // trigger conversion scripts here
+    };
+
   });
 
   // You can register as many callbacks as you like
