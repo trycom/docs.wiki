@@ -8,7 +8,7 @@ We have exposed `TrySDK.analytics.onTrack` for piping analytics events to you. M
 window.tryAsyncInit = function() {
 
   // register a callback
-  var myCustomCallback = TrySDK.analytics.onTrack(eventName, payload){
+  var myCustomCallback = TrySDK.analytics.onTrack(function(eventName, payload) {
     // this callback is triggered every time an analytics event is fired
 
     // so for example you can pipe all events to Google Analytics
@@ -22,12 +22,12 @@ window.tryAsyncInit = function() {
     // if you also want to single out the conversion events and fire a specific snippet only on conversion
     if(eventName === 'try_button.try_successful.viewed' || eventName === 'try_button.try_over_limit.viewed') {
       // trigger conversion scripts here
-    };
+    }
 
   });
 
   // You can register as many callbacks as you like
-  
+
   // Since `onTrack()` returns the reference to your callback
   // You can also remove callbacks by passing in that reference to `offTrack`
   if(someReasonToStopPiping === true) {
