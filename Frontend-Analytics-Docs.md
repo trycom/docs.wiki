@@ -28,10 +28,10 @@ window.tryAsyncInit = function() {
 
   // You can register as many callbacks as you like
 
-  // Since `onTrack()` returns the reference to your callback
-  // You can also remove callbacks by passing in that reference to `offTrack`
+  // Since onTrack() returns the reference to your callback
+  // You can also remove callbacks by passing in that reference to offTrack
   if(someReasonToStopPiping === true) {
-    `TrySDK.analytics.offTrack(myCustomCallback)`;
+    TrySDK.analytics.offTrack(myCustomCallback);
   }
 
 }
